@@ -4,19 +4,10 @@
       "type": "function",
       "function": {
         "name": "kissdomain_api_info",
-        "description": "Return short information about the public kissdomain Agent API, including whether traceroute and smtp-check are available. This call does not count towards the daily request limit. Base URL: https://kissdomain.de/api/agent/v1/",
+        "description": "Return short information about the public kissdomain Agent API, including whether traceroute and smtp-check are available. This call does not count towards the daily request limit. Takes no parameters (the info endpoint rejects ?lang=). Base URL: https://kissdomain.de/api/agent/v1/",
         "parameters": {
           "type": "object",
-          "properties": {
-            "lang": {
-              "type": "string",
-              "enum": [
-                "de",
-                "en"
-              ],
-              "description": "Optional response language. If omitted, text is returned in both German and English."
-            }
-          },
+          "properties": {},
           "additionalProperties": false
         }
       }
